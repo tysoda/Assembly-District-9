@@ -1163,3 +1163,9 @@ poll_utc,geography,http_status,error,reporting_time,reporting,last_modified,etag
 2026-12-06T18:14:50+00:00,sacramento,200,,"November 25, 2026, 5:30 p.m.",100% (64 of 64) precincts reporting,,,b60908d72da21924,False
 2026-12-06T18:14:50+00:00,san-joaquin,200,,"November 25, 2026, 5:46 p.m.",100% (164 of 164) precincts reporting,,,1059b5df714e1869,False
 2026-12-06T18:14:50+00:00,stanislaus,200,,"November 30, 2026, 9:00 a.m.",100% (61 of 61) precincts reporting,,,a9180cc44d66acfd,False
+2026-12-07T00:38:32+00:00,district,200,,"December 3, 2026, 5:07 p.m.",100% (303 of 303) precincts reporting,,,0f9d86b5d60724b9,False
+2026-12-07T00:38:32+00:00,amador,200,,"November 25, 2026, 2:50 p.m.",100% (8 of 8) precincts reporting,,,a09264420965265e,False
+2026-12-07T00:38:32+00:00,calaveras,200,,"December 2, 2026, 1:51 p.m.",100% (6 of 6) precincts reporting,,,b4b3b06e9a30addf,False
+2026-12-07T00:38:32+00:00,sacramento,200,,"November 25, 2026, 5:30 p.m.",100% (64 of 64) precincts reporting,,,b60908d72da21924,False
+2026-12-07T00:38:32+00:00,san-joaquin,200,,"November 25, 2026, 5:46 p.m.",100% (164 of 164) precincts reporting,,,1059b5df714e1869,False
+2026-12-07T00:38:32+00:00,stanislaus,200,,"November 30, 2026, 9:00 a.m.",100% (61 of 61) precincts reporting,,,a9180cc44d66acfd,False
